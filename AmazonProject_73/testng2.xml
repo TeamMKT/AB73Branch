@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke Suite">
+  <test  name="Testing on Chromium">
+  <parameter name="broserengine" value="chromium"></parameter>
+    <classes>
+     <class name="automationpractice.AmazonProject_73.TC05_BuyNow"/>
+        </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
